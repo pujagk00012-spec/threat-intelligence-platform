@@ -1,0 +1,127 @@
+[
+  {
+    "ip": "193.47.62.69",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "193.47.62.153",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "193.47.62.152",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.123.109.183",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.123.109.181",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "80.94.95.116",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "80.94.95.115",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "45.148.10.61",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "193.47.62.149",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.152.221.36",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.152.221.19",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.123.109.116",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "85.11.167.72",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "71.6.146.186",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "45.156.87.78",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "45.156.87.50",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "45.156.87.189",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "45.148.10.240",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "195.178.110.26",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "193.47.62.148",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "104.28.195.106",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "94.26.106.252",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.174.95.106",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.152.221.51",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  },
+  {
+    "ip": "93.152.221.43",
+    "source": "romainmarcoux full-300k-aa",
+    "severity": "High"
+  }
+]
